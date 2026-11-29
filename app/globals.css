@@ -80,6 +80,14 @@ img {
   letter-spacing: 0.08em;
 }
 
+.brand-logo {
+  display: block;
+  width: 120px;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 10px 18px rgba(74, 45, 29, 0.18));
+}
+
 .brand-name {
   margin: 0;
   font-weight: 700;

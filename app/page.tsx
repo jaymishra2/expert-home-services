@@ -101,7 +101,14 @@ export default function Home() {
 		<main className="page-shell">
 			<header className="topbar">
 				<div className="brand-wrap">
-					<div className="brand-mark">EH</div>
+					<Image
+						src="/logo.png"
+						alt="Expert Home Services logo"
+						width={120}
+						height={120}
+						priority
+						className="brand-logo"
+					/>
 					<div>
 						<p className="brand-name">Expert Home Services</p>
 						<span className="brand-tag">
@@ -136,7 +143,7 @@ export default function Home() {
 						<a href="#services" className="primary-button">
 							Explore Services
 						</a>
-						<a href="tel:+919876543210" className="secondary-button">
+						<a href="tel:+919404548587" className="secondary-button">
 							Call Now
 						</a>
 					</div>
@@ -309,17 +316,36 @@ export default function Home() {
 					<div className="contact-details">
 						<div>
 							<span>Call us</span>
-							<a href="tel:+919876543210">+91 98765 43210</a>
+							<a href="tel:+919404548587">+91 94045 48587</a>
+							<a href="tel:+917276395826">+91 72763 95826</a>
 						</div>
 						<div>
-							<span>Email</span>
-							<a href="mailto:info@experthomeservices.in">
-								info@experthomeservices.in
+							<span>WhatsApp</span>
+							<a
+								href="https://wa.me/919404548587"
+								target="_blank"
+								rel="noreferrer"
+							>
+								+91 94045 48587
+							</a>
+							<a
+								href="https://wa.me/917276395826"
+								target="_blank"
+								rel="noreferrer"
+							>
+								+91 72763 95826
 							</a>
 						</div>
 						<div>
+							<span>Email</span>
+							<a href="mailto:rammore78@gmail.com">rammore78@gmail.com</a>
+						</div>
+						<div>
 							<span>Address</span>
-							<p>Pune, Maharashtra, India</p>
+							<p>
+								Office No 2, Old Mundhawa Road, Chandan Nagar, Kharadi, Pune
+								411014
+							</p>
 						</div>
 						<div>
 							<span>Working Hours</span>
